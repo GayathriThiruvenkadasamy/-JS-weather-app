@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <Meta name="description" content="Weather-Map Using Javascript">
+    <link href="style.css" rel="StyleSheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>WeatherMap</title>
+</head>
+
+<body class="bg">
+
+    <header>
+        <h1 class="text-center m-5"><img src="images/cloudy-day.png" style="width: 40px;"> Weather Forecasting🌦️🌦️</h1>
+    </header>
+    <main>
+        <!-- <div class="container rounded shodowed m-5 p-5"> -->
+            <div>
+                <div class="d-flex justify-content-center align-items-center">
+                    <div class="input-group w-50 border p-5 rounded bg-secondary shadowed-lg">
+                        <input type="text p-2" id="userInput" class="form-control w-50" placeholder="Enter City Name">
+                        <button type="button p-2" onclick="getResult()" class="form-control bg-primary">Search</button>
+                    </div>
+                </div>
+                <div id="weatherResult" class="mt-5">
+
+                </div>
+            </div>
+        <!-- </div> -->
+    </main>
+
+    <script src="script.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
